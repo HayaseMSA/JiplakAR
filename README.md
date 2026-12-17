@@ -24,13 +24,13 @@ Versi sumber terbaru: **2.7**. APK versi terbit tersedia di halaman
 
 ## Fitur
 
-- **Ambil Foto / Galeri / Tersimpan** — pilih gambar referensi dari
+- **Ambil Foto / Galeri / Tersimpan**: pilih gambar referensi dari
   kamera, galeri (langsung menampilkan isi galeri), atau gambar yang
   pernah disimpan di aplikasi.
-- **Menggambar dengan Kamera** — gambar tembus pandang di atas kertas,
+- **Menggambar dengan Kamera**: gambar tembus pandang di atas kertas,
   lengkap dengan kunci layar, senter, ganti kamera depan/belakang,
   serta tombol foto dan video.
-- **Menggambar di Layar** — kertas diletakkan di atas layar, gambar
+- **Menggambar di Layar**: kertas diletakkan di atas layar, gambar
   tampil penuh dengan alat yang sama.
 - Alat bantu: **Outline** dengan kekuatan garis, transparansi,
   kecerahan, cermin, perbesar, putar 90°, ganti foto, simpan, dan reset.

@@ -16,13 +16,13 @@ Latest source version: **2.7**. Published APKs are on the
 
 ## Features
 
-- **Take Photo / Gallery / Saved** — pick a reference from the camera,
+- **Take Photo / Gallery / Saved**: pick a reference from the camera,
   the gallery (opens straight into your photos), or images saved in
   the app before.
-- **Draw with Camera** — a translucent overlay above your paper, with
+- **Draw with Camera**: a translucent overlay above your paper, with
   screen lock, torch, front/back camera switch, and photo and video
   capture buttons.
-- **Draw on Screen** — place paper over the display and trace the
+- **Draw on Screen**: place paper over the display and trace the
   full-screen image with the same tools.
 - Tools: **Outline** with line strength, transparency, brightness,
   mirror, zoom, rotate 90°, change photo, save, and reset. The Save
