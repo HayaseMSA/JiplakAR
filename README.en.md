@@ -50,4 +50,4 @@ included in this repository.
 
 ## License
 
-[GPL-3.0](LICENSE) © 2026 HayaseMSA.
+[MIT](LICENSE) © 2026 HayaseMSA.

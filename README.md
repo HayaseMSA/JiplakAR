@@ -57,4 +57,4 @@ debug dibuat otomatis saat build pertama dan tidak ikut di repo ini.
 
 ## Lisensi
 
-[GPL-3.0](LICENSE) © 2026 HayaseMSA.
+[MIT](LICENSE) © 2026 HayaseMSA.
